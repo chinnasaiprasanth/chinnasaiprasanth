@@ -1,75 +1,49 @@
-# Hi, I’m Chinna Sai Prasanth Narsing 👋
+## 👋 Chinna Sai Prasanth Narsing 
 
-I’m a Data Science enthusiast with a strong foundation in Electronics and Communication Engineering and a Master’s concentration in Electrical Engineering.
+Data Science professional with a strong foundation in Electronics & Communication Engineering and a Master’s concentration in Electrical Engineering.
 
-My work sits at the intersection of data, engineering, and real-world systems — combining analytical thinking with core engineering principles to solve practical problems.
-
----
-
-## 🚀 What I Do
-
-• Build data-driven solutions using Python and SQL  
-• Develop machine learning models for predictive insights  
-• Design secure and optimized systems based on strong engineering fundamentals  
-• Create dashboards and analytics solutions for decision support  
+I build intelligent, data-driven systems by combining engineering fundamentals with analytics, machine learning, and scalable data solutions.
 
 ---
 
-## 🛠 Technical Skills
-
-### Programming & Data
-Python  
-SQL  
-Pandas  
-NumPy  
-Scikit-learn  
-
-### Data Visualization & Analytics
-Power BI  
-Tableau  
-Excel  
-Matplotlib  
-
-### Engineering & Systems
-Digital Systems  
-Signal Processing  
-Embedded Systems  
-Control Systems  
-Wireless Communication  
-
-### Databases & Cloud
-MySQL  
-PostgreSQL  
-MongoDB  
-AWS (Foundational knowledge)  
+## 🔎 Focus
+Data Science • Machine Learning • Data Engineering • Electrical Systems • Intelligent Automation • Financial Analytics
 
 ---
 
-## 📌 Featured Projects
+## 🛠 Skills
+
+**Programming & ML**  
+Python | SQL | Pandas | NumPy | Scikit-learn | Feature Engineering | Model Evaluation  
+
+**Data Analytics & BI**  
+Power BI | Tableau | Excel | Data Cleaning | Exploratory Data Analysis (EDA) | KPI Reporting  
+
+**Data Engineering & Databases**  
+MySQL | PostgreSQL | MongoDB | ETL Pipelines | Data Modeling | AWS  
+
+**Engineering Core**  
+Signal Processing | Embedded Systems | Control Systems | Wireless Communication | Digital Systems  
+
+**Tools & Workflow**  
+Git | GitHub | Jupyter Notebook | VS Code  
+
+---
+
+## 📌 Selected Work
 
 **Modified AES Encryption System**  
-Designed a secure file transmission model using a modified encryption algorithm to enhance wireless communication security.
+Designed a secure wireless communication model using enhanced encryption techniques.
 
-**Automated Smart Vacuum System**  
-Developed an embedded system integrating sensors and microcontrollers for autonomous navigation and obstacle detection.
+**Autonomous Smart Vacuum System**  
+Developed an embedded system integrating sensors and control logic for intelligent navigation.
 
 **Data Analytics & Financial Reporting Projects**  
-Built SQL-based reporting pipelines and interactive dashboards to analyze structured financial datasets.
+Built SQL-driven reporting pipelines and interactive dashboards for structured financial datasets.
 
 ---
 
-## 🎯 Career Focus
+## 📫 Connect
 
-I am actively building expertise in:
-
-• Data Science & Machine Learning  
-• Applied Analytics in Engineering Systems  
-• Intelligent Systems & Automation  
-• Scalable Data Pipelines  
-
----
-
-## 📫 Connect With Me
-
-LinkedIn: https://linkedin.com/in/narsing-chinna-sai-prasanth/ 
+LinkedIn: https://linkedin.com/in/narsing-chinna-sai-prasanth/  
 Email: chinnasaiprasanth@gmail.com
